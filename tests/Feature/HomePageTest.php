@@ -30,6 +30,8 @@ class HomePageTest extends TestCase
             ->assertSee('rel="canonical"', false)
             ->assertSee(__('予定・メモ・写真・メッセージを、ひとつの場所に。'), false)
             ->assertSee(__('Todo・メモ・写真をひとつにまとめて管理｜sa2-plus'), false)
+            ->assertSee('youtube.com/embed/9yUCx2S9z94', false)
+            ->assertSee(__('sa2-plusの紹介動画'), false)
             ->assertSee(__('本格利用はスタンダード、家族・小組織はテナント契約が中心です。ライトは短期間のお試し（約:gbGB）です。', ['gb' => $lightGb]), false)
             ->assertSee(__('ログイン'), false)
             ->assertSee(__('スタンダード／テナントは運営確認後に登録メールが届きます。ライト（お試し）は自動審査のうえメールが届きます。'), false)

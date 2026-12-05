@@ -816,6 +816,7 @@
     "sa2-plusとは": "About sa2-plus",
     "sa2-plusとは？": "What is sa2-plus?",
     "sa2-plusのPhotos機能では、大切な写真をオンラインで保存・管理できます。旅行の写真や日常の記録など、必要な写真を整理して保存できます。Todoやメモとあわせて利用することで、写真だけでなく、日々の情報をひとつのWebアプリでまとめて管理できます。利用する環境に応じてCloudflare R2やBackblaze B2などの外部ストレージにも対応できます。": "With sa2-plus Photos, you can save and manage important photos online. Organize travel shots and everyday records. Used with todos and notes, you can manage not only photos but everyday information in one web app. Depending on your setup, external storage such as Cloudflare R2 or Backblaze B2 is also supported.",
+    "sa2-plusの紹介動画": "sa2-plus introduction video",
     "sa2-plusは、Todo・メモ・写真をひとつにまとめて管理できるWebアプリです。": "sa2-plus is a web app that lets you manage todos, notes, and photos in one place.",
     "sa2-plusは、Todo・メモ・写真をひとつにまとめて管理できるWebアプリです。「やること」はTodo、「残しておきたい情報」はメモ、「記録しておきたい画像」はPhotos。日々の情報をひとつのサービスでまとめて管理できます。": "sa2-plus is a web app for managing todos, notes, and photos together. Todos for what to do, notes for what to keep, Photos for images to remember—everyday information in one service.",
     "sa2-plusを始める": "Get started with sa2-plus",

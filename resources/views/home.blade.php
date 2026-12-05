@@ -71,80 +71,16 @@
             </p>
           </div>
 
-          <div class="lp-devices" aria-hidden="true">
-            <div class="lp-badge">{{ __('Todo・予定・メモ・写真をひとつに') }}</div>
-            <div class="lp-laptop">
-              <div class="lp-laptop-lid">
-                <div class="lp-laptop-bezel">
-                  <span class="lp-laptop-camera"></span>
-                  <div class="lp-laptop-screen">
-                    <aside class="lp-mini-side">
-                      <span class="is-on">📅</span>
-                      <span>✓</span>
-                      <span>📝</span>
-                      <span>🖼</span>
-                      <span>💬</span>
-                      <span>✉</span>
-                      <span>🗺</span>
-                    </aside>
-                    <div class="lp-mini-main">
-                      <div class="lp-mini-card is-todo">
-                        <b>{{ __('今日の予定') }}</b>
-                        <ul>
-                          <li><i></i>{{ __('提案書を作成') }}</li>
-                          <li><i class="is-on"></i>{{ __('チームミーティング 10:00') }}</li>
-                          <li><i></i>{{ __('買い物リストを確認') }}</li>
-                        </ul>
-                      </div>
-                      <div class="lp-mini-card is-photos">
-                        <b>{{ __('Photos') }}</b>
-                        <div class="lp-mini-photos">
-                          <span class="is-a"></span>
-                          <span class="is-b"></span>
-                          <span class="is-c"></span>
-                        </div>
-                      </div>
-                      <div class="lp-mini-card is-note">
-                        <b>{{ __('メモ') }}</b>
-                        <em>{{ __('アイデアメモ') }}</em>
-                        <span>{{ __('週末の予定と買い物を整理') }}</span>
-                      </div>
-                      <div class="lp-mini-card is-msg">
-                        <b>{{ __('メッセージ') }}</b>
-                        <ul class="lp-mini-chats">
-                          <li><i class="is-t">田</i><span>{{ __('田中さん') }}</span></li>
-                          <li><i class="is-s">佐</i><span>{{ __('佐藤さん') }}</span></li>
-                          <li><i class="is-y">山</i><span>{{ __('山本さん') }}</span></li>
-                        </ul>
-                      </div>
-                      <div class="lp-mini-card is-mail">
-                        <b>{{ __('メール') }}</b>
-                        <div class="lp-mini-mail">
-                          <span>{{ __('受信トレイ') }} (3)</span>
-                          <span>{{ __('重要') }} (1)</span>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <div class="lp-laptop-hinge"></div>
-              <div class="lp-laptop-base"></div>
-            </div>
-            <div class="lp-phone">
-              <div class="lp-phone-island"></div>
-              <div class="lp-phone-screen">
-                <b>{{ __('マップ') }} · {{ __('路線') }}</b>
-                <div class="lp-phone-map">
-                  <span class="lp-phone-path"></span>
-                  <span class="lp-phone-pin"></span>
-                </div>
-                <ul class="lp-phone-stops">
-                  <li><span>{{ __('渋谷') }}</span><strong>{{ __('15分') }}</strong></li>
-                  <li><span>{{ __('新宿') }}</span><strong>{{ __('22分') }}</strong></li>
-                  <li><span>{{ __('東京') }}</span><strong>{{ __('33分') }}</strong></li>
-                </ul>
-              </div>
+          <div class="lp-hero-media">
+            <div class="lp-hero-video">
+              <iframe
+                src="https://www.youtube.com/embed/9yUCx2S9z94?rel=0&playsinline=1&controls=1&fs=1"
+                title="{{ __('sa2-plusの紹介動画') }}"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowfullscreen
+                loading="lazy"
+                referrerpolicy="strict-origin-when-cross-origin"
+              ></iframe>
             </div>
           </div>
         </div>
